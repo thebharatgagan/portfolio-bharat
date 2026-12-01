@@ -144,6 +144,7 @@ header{
     justify-content: space-between;
     align-items: left;
     font-size: 30px;
+    line-height: 30px;
 }
 
 .right_hero_container{
@@ -154,7 +155,7 @@ header{
 
 .socialmediacontainer{
     display: flex;
-    justify-content: space-around;
+    justify-content: space-evenly;
     align-items: center;
 }
 
@@ -176,4 +177,36 @@ header{
 
 .socialmediacontainer ul li a:hover{
     text-decoration: underline;
+}
+
+/* projects-section */
+
+.projects_title{
+    width: auto;
+    margin: 200px;
+    text-align: center;
+    font-size: 30px;
+}
+
+.left-pro-container img{
+    display: flex;
+    width: 500px;
+    height: 500px;
+    border: 1px solid grey;
+    border-radius: 20px;
+    background-color: rgb(44, 44, 44);
+    padding: 10px;
+    justify-content: center;
+    align-items: center;
+}
+
+.right-pro-container{
+    justify-content: center;
+    align-items: right;
+}
+
+.right-pro-container .feature-project{
+    display: flex;
+    justify-content: center;
+    align-items: right;
 }

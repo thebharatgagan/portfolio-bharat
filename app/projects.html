@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>bharat-portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <div class="left">
+            <h4>Projects</h4>
+        </div>
+        
+        <div class="right">
+            <ul>
+                <li><a href="dashboard.html">Home</a></li>
+                <li><a href="activities.html">Activities</a></li>
+                <li><a href="#">Service</a></li>
+                <li><a href="about.html">About</a></li>
+            </ul>
+        </div>
+    </header>
+<main>
+    <section>
+        <div class="projects_title">
+            <p><i>"From concept to clickable."</i></p>
+        </div>
+        <div class="projects">
+            <div class="left-pro-container">
+                <img src="images/tap-metro.png" alt="tap-metro" width="500px" height="500px"> 
+            </div>
+            <div class="right-pro-container">
+                <span class="feature-project"> 
+                <h3>TapMetro: Web-NFC Contactless Transit & AFC Gate Simulator</h3>
+                <p><i>A mobile-first Pan-India metro transit prototype combining a WhatsApp UPI Recharge Bot with 0.3s Web NFC Gate Tapping <br>
+                    to eliminate station ticket queues, physical card fees, and AVM balance-sync delays.</i></p>
+                
+                <h4>Tech Stack: HTML5, CSS3, JavaScript (ES6+), Web NFC API (NDEFReader), Web Audio API.</h4>
+
+                <h4>Currently, daily commuters face three major friction points:</h4>
+                <ul>
+                    <li>1. Long queues at metro stations for ticket purchase and recharge.</li>
+                    <li>2. Physical card fees and maintenance costs.</li>
+                    <li>3. Delays in balance synchronization across Automated Fare Collection (AFC) gates.</li>
+                </ul>
+
+                <h4>TapMetro addresses these issues and solve by:</h4>
+                <ul>
+                    <li><b>WhatsApp Transit Bot:</b> Commuters check their balance, top up via instant UPI, or generate single-journey QR tickets directly inside WhatsApp without installing an additional app. Recharged funds sync immediately to the virtual pass with zero AVM machine tapping.</li>
+                    <li><b>Smartphone NFC Tap-and-Go:</b> Uses browser-based contactless emulation (Web NFC API) paired with an interactive Metro AFC Turnstile Gate Simulator that calculates 10% Smart Card fare discounts, validates balance in 0.3 seconds, and triggers real-time audio/visual gate feedback.</li>
+                </ul>
+                </span>
+            </div>
+            
+        </div>
+    </section>
+</main>
+</body>
+</html>
