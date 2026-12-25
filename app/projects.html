@@ -3,69 +3,69 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>bharat-portfolio</title>
-
+    <meta name="description" content="Selected software projects by Bharat Gagan, including TapMetro.">
+    <title>Projects | Bharat Gagan</title>
     <link rel="stylesheet" href="style.css">
-
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
 </head>
 <body>
     <header>
-        <nav class="navbar">
-            <div class="left">
-                <a href="Home.html" class="nav-btn">Home</a>
-            </div>
-
-            <div class="right">
-                <a href="#project" class="nav-btn">Project</a>
-                <a href="#services" class="nav-btn">Services</a>
-            </div>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="nav-link" href="Home.html">Home</a>
+            <a class="nav-link is-current" href="projects.html" aria-current="page">Projects</a>
+            <a class="nav-link" href="contact.html">Contact</a>
         </nav>
     </header>
-<main>
-    <section>
-        <div class="projects_title">
-            <p><i>"From concept to clickable."</i></p>
-        </div>
-        <div class="projects">
-            <div class="left-pro-container">
-                <img src="images/tap-metro.png" alt="tap-metro" width="500px" height="500px"> 
+
+    <main class="project-page">
+        <section class="project-intro" aria-labelledby="projects-title">
+            <span class="section-kicker">SELECTED WORK</span>
+            <h1 id="projects-title">Projects</h1>
+            <p>From concept to clickable. A look at the ideas I’m turning into practical software.</p>
+        </section>
+
+        <article class="featured-project">
+            <div class="project-visual">
+                <img src="images/tap-metro.png" alt="TapMetro transit interface and gate simulator preview">
+                <span class="project-number">01 <span>/ FEATURED PROJECT</span></span>
             </div>
-            <div class="right-pro-container">
-                <span class="feature-project"> 
-                    <div class="main-title-project">
-                    <h3>-TapMetro: Web-NFC Contactless Transit & AFC Gate Simulator</h3>
-                     <p><i>A mobile-first Pan-India metro transit prototype combining a WhatsApp UPI Recharge Bot with 0.3s Web NFC Gate Tapping <br>
-                        to eliminate station ticket queues, physical card fees, and AVM balance-sync delays.</i></p>
-                    </div>
-                    <div class="tech-stack">
-                        <h4>Tech Stack: HTML5, CSS3, JavaScript (ES6+), Web NFC API (NDEFReader), Web Audio API.</h4>
-                    </div>
 
-                    <div class="project-properties">
-                        <h4>----Currently, daily commuters face three major friction points:----</h4>
-                            <ul>
-                                <li>1. Long queues at metro stations for ticket purchase and recharge.</li>
-                                <li>2. Physical card fees and maintenance costs.</li>
-                                <li>3. Delays in balance synchronization across Automated Fare Collection (AFC) gates.</li>
-                            </ul>
-                            <h4>----TapMetro addresses these issues and solve by:----</h4>
-                            <ul>
-                                <li><b>WhatsApp Transit Bot:</b> Commuters check their balance, top up via instant UPI, or generate single-journey QR tickets directly inside WhatsApp without installing an additional app. Recharged funds sync immediately to the virtual pass with zero AVM machine tapping.</li>
+            <div class="project-content">
+                <span class="project-category">WEB APP · TRANSIT</span>
+                <h2>TapMetro</h2>
+                <p class="project-summary">A mobile-first metro transit prototype that brings virtual pass recharging and contactless gate simulation together.</p>
 
-                                <li><b>Smartphone NFC Tap-and-Go:</b> Uses browser-based contactless emulation (Web NFC API) paired with an interactive Metro AFC Turnstile Gate Simulator that calculates 10% Smart Card fare discounts, validates balance in 0.3 seconds, and triggers real-time audio/visual gate feedback.</li>
-                            </ul>
-                    </div>
+                <div class="project-tech" aria-label="Technologies used">
+                    <span>HTML5</span><span>CSS3</span><span>JavaScript</span><span>Web NFC</span><span>Web Audio</span>
+                </div>
 
-                <button><a href="https://github.com/thebharatgagan/TapMetro-NFC-Transit" target="_blank">View Project</a></button>
-                <button id="linkedin-button"><a href="https://www.linkedin.com/posts/bharat-gagan-359857451_webdevelopment-html-css-ugcPost-7530924650747314177-9tPj/?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7530924651703635968&highlightedUpdateType=SOCIAL_SHARE&origin=SOCIAL_SHARE&utm_source=share&utm_medium=member_ios&rcm=ACoAAHF_djUBSxS3_quaIB4F-pb_4iHtoU1SSaE" target="_blank">View Post</a></button>
-                </span>
+                <div class="project-highlights">
+                    <section>
+                        <h3>What it explores</h3>
+                        <p>Reducing ticket queues, physical card overhead, and balance sync delays for daily metro commuters.</p>
+                    </section>
+                    <section>
+                        <h3>Key features</h3>
+                        <ul>
+                            <li>WhatsApp transit bot concept for balance checks, UPI top-ups, and QR tickets.</li>
+                            <li>Web NFC tap-and-go flow paired with an interactive AFC gate simulator.</li>
+                            <li>Fare validation with live audio and visual feedback.</li>
+                        </ul>
+                    </section>
+                </div>
+
+                <div class="project-actions">
+                    <a class="project-button project-button-primary" href="https://github.com/thebharatgagan/TapMetro-NFC-Transit" target="_blank" rel="noopener noreferrer">View on GitHub <span aria-hidden="true">↗</span></a>
+                    <a class="project-button project-button-secondary" href="https://www.linkedin.com/posts/bharat-gagan-359857451_webdevelopment-html-css-ugcPost-7530924650747314177-9tPj/?highlightedUpdateUrn=urn%3Ali%3Aactivity%3A7530924651703635968&amp;highlightedUpdateType=SOCIAL_SHARE&amp;origin=SOCIAL_SHARE&amp;utm_source=share&amp;utm_medium=member_ios&amp;rcm=ACoAAHF_djUBSxS3_quaIB4F-pb_4iHtoU1SSaE" target="_blank" rel="noopener noreferrer">View project post <span aria-hidden="true">↗</span></a>
+                </div>
             </div>
-            
-        </div>
-    </section>
-</main>
+        </article>
+    </main>
+    <footer class="site-footer">
+        <p>© 2026 Bharat Gagan</p>
+        <a href="mailto:bharatgagan07@gmail.com">Let’s connect <span aria-hidden="true">↗</span></a>
+    </footer>
 </body>
 </html>

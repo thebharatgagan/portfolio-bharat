@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Bharat Gagan about projects, collaboration, or opportunities.">
+    <title>Contact | Bharat Gagan</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="nav-link" href="Home.html">Home</a>
+            <a class="nav-link" href="projects.html">Projects</a>
+            <a class="nav-link is-current" href="contact.html" aria-current="page">Contact</a>
+        </nav>
+    </header>
+
+    <main class="contact-page">
+        <section class="contact-intro" aria-labelledby="contact-title">
+            <span class="section-kicker">LET’S CONNECT</span>
+            <h1 id="contact-title">Have a project in mind?</h1>
+            <p>Send me a message about a project, collaboration, or opportunity. I’ll get back to you by email.</p>
+            <a class="contact-email" href="mailto:bharatgagan07@gmail.com">bharatgagan07@gmail.com</a>
+        </section>
+
+        <form class="contact-form" id="contact-form">
+            <div class="contact-field-row">
+                <label class="contact-field">
+                    <span>Your name</span>
+                    <input type="text" name="name" autocomplete="name" placeholder="Name" required>
+                </label>
+                <label class="contact-field">
+                    <span>Your email</span>
+                    <input type="email" name="email" autocomplete="email" placeholder="you@example.com" required>
+                </label>
+            </div>
+            <label class="contact-field">
+                <span>Subject</span>
+                <input type="text" name="subject" placeholder="What would you like to discuss?" required>
+            </label>
+            <label class="contact-field">
+                <span>Message</span>
+                <textarea name="message" rows="6" placeholder="Write your message here..." required></textarea>
+            </label>
+            <div class="contact-form-footer">
+                <p id="contact-status" class="contact-status" aria-live="polite">Your email app will open with your message ready to send.</p>
+                <button class="contact-submit" type="submit">Send message <span aria-hidden="true">↗</span></button>
+            </div>
+        </form>
+    </main>
+
+    <script src="contact.js"></script>
+    <footer class="site-footer">
+        <p>© 2026 Bharat Gagan</p>
+        <a href="mailto:bharatgagan07@gmail.com">Let’s connect <span aria-hidden="true">↗</span></a>
+    </footer>
+</body>
+</html>

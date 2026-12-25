@@ -13,16 +13,11 @@
 </head>
 <body>
     <header>
-        <div class="left">
-            <h4>Home</h4>
-        </div>
-        
-        <div class="right">
-            <ul>
-                <li><a href="projects.html">Projects</a></li>
-                <li><a href="Education.html">Education</a></li>
-            </ul>
-        </div>
+        <nav class="site-nav" aria-label="Main navigation">
+            <a class="nav-link is-current" href="Home.html" aria-current="page">Home</a>
+            <a class="nav-link" href="projects.html">Projects</a>
+            <a class="nav-link" href="contact.html">Contact</a>
+        </nav>
     </header>
 
 <main>
@@ -38,17 +33,98 @@
             </div>
         </div>
 
+        <section class="education-section" aria-labelledby="education-title">
+            <div class="education-heading">
+                <span class="section-kicker">EDUCATION</span>
+                <h2 id="education-title">Building my foundation</h2>
+            </div>
+            <article class="education-card">
+                <img class="education-mark" src="images/andc.png" alt="Acharya Narendra Dev College logo">
+                <div class="education-details">
+                    <h3>Bachelor of Science</h3>
+                    <p class="education-subject">Physical Science and Computer Science</p>
+                    <p class="education-college">Acharya Narendra Dev College, University of Delhi</p>
+                </div>
+                <span class="education-year">2nd Year</span>
+            </article>
+        </section>
+
+        <section class="certifications-section" aria-labelledby="certifications-title">
+            <div class="certifications-heading">
+                <span class="section-kicker">LEARNING &amp; GROWTH</span>
+                <h2 id="certifications-title">Certifications</h2>
+            </div>
+            <article class="certification-card">
+                <span class="certificate-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" focusable="false"><path d="M6 3.75h8l4 4v6.5M14 3.75v4h4M6 3.75v16.5h7M9 11h6M9 14.5h4M16.5 16l1.4 1.4 2.9-3"/><circle cx="17.5" cy="17" r="4.25"/></svg>
+                </span>
+                <div class="certificate-details">
+                    <span class="certificate-label">PYTHON · CERTIFICATE</span>
+                    <h3>Python Certificate</h3>
+                    <p>View the certificate document</p>
+                </div>
+                <a class="certificate-link" href="certificates/python-certificate.pdf" target="_blank" rel="noopener noreferrer">View certificate <span aria-hidden="true">↗</span></a>
+            </article>
+        </section>
+
+        <section class="skills-section" aria-labelledby="skills-title">
+            <div class="skills-heading">
+                <span class="section-kicker">WHAT I WORK WITH</span>
+                <h2 id="skills-title">Skills &amp; Tools</h2>
+                <p>A snapshot of the technologies I use to build and ship projects.</p>
+            </div>
+            <div class="skills-graph">
+                <article class="skill-group" style="--group-index: 0">
+                    <div class="skill-group-heading"><span class="skill-group-icon" aria-hidden="true">01</span><h3>Frontend</h3></div>
+                    <ul class="skill-nodes">
+                        <li><span class="skill-node"></span>HTML</li>
+                        <li><span class="skill-node"></span>CSS</li>
+                        <li><span class="skill-node"></span>Bootstrap</li>
+                    </ul>
+                </article>
+                <article class="skill-group" style="--group-index: 1">
+                    <div class="skill-group-heading"><span class="skill-group-icon" aria-hidden="true">02</span><h3>Backend</h3></div>
+                    <ul class="skill-nodes">
+                        <li><span class="skill-node"></span>Python</li>
+                        <li><span class="skill-node"></span>C++</li>
+                        <li><span class="skill-node"></span>JavaScript</li>
+                    </ul>
+                </article>
+                <article class="skill-group" style="--group-index: 2">
+                    <div class="skill-group-heading"><span class="skill-group-icon" aria-hidden="true">03</span><h3>Tools &amp; DevOps</h3></div>
+                    <ul class="skill-nodes">
+                        <li><span class="skill-node"></span>Git &amp; GitHub</li>
+                        <li><span class="skill-node"></span>Docker</li>
+                        <li><span class="skill-node"></span>CI/CD</li>
+                    </ul>
+                </article>
+            </div>
+        </section>
+
         <div class="socialmediacontainer">
-            <ul>
-                <li><a href="https://www.youtube.com/@bhuvansharmaoriginals">YouTube</a></li>
-                <li><a href="https://www.instagram.com/@thebhuvansharma">Instagram</a></li>
-                <li><a href="https://www.linkedin.com/in/bharatgagan">LinkedIn</a></li>
-                <li><a href="https://github.com/thebharatgagan">Github</a></li>
-                <li><a href="https://open.spotify.com/artist/4HbVDByYblwkCJO3y2aE3m">Spotify</a></li>
+            <ul aria-label="Social media links">
+                <li><a href="https://www.youtube.com/@bhuvansharmaoriginals" aria-label="YouTube" title="YouTube">
+                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#ff0000" d="M23.5 6.2a3 3 0 0 0-2.1-2.1C19.5 3.6 12 3.6 12 3.6s-7.5 0-9.4.5A3 3 0 0 0 .5 6.2 31 31 0 0 0 0 12a31 31 0 0 0 .5 5.8 3 3 0 0 0 2.1 2.1c1.9.5 9.4.5 9.4.5s7.5 0 9.4-.5a3 3 0 0 0 2.1-2.1A31 31 0 0 0 24 12a31 31 0 0 0-.5-5.8Z"/><path fill="#fff" d="m9.6 15.5 6.3-3.5-6.3-3.5z"/></svg>
+                </a></li>
+                <li><a href="https://www.instagram.com/@thebhuvansharma" aria-label="Instagram" title="Instagram">
+                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="#c13584" stroke-width="2.2"/><circle cx="12" cy="12" r="4.2" fill="none" stroke="#c13584" stroke-width="2.2"/><circle cx="17.8" cy="6.5" r="1.2" fill="#c13584"/></svg>
+                </a></li>
+                <li><a href="https://www.linkedin.com/in/bharatgagan" aria-label="LinkedIn" title="LinkedIn">
+                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><rect x="1" y="1" width="22" height="22" rx="2.5" fill="#0a66c2"/><text x="4.1" y="18.1" fill="#fff" font-family="Outfit, sans-serif" font-size="14.2" font-weight="700" letter-spacing="-.7">in</text></svg>
+                </a></li>
+                <li><a href="https://github.com/thebharatgagan" aria-label="GitHub" title="GitHub">
+                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><path fill="#181717" d="M12 .8a11.2 11.2 0 0 0-3.54 21.83c.56.1.77-.24.77-.54v-2.1c-3.14.68-3.8-1.33-3.8-1.33-.51-1.3-1.25-1.64-1.25-1.64-1.02-.7.08-.69.08-.69 1.13.08 1.72 1.16 1.72 1.16 1 1.71 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.24 1.16-3.03-.12-.29-.5-1.44.11-3 0 0 .95-.3 3.08 1.16a10.7 10.7 0 0 1 5.6 0c2.13-1.45 3.08-1.16 3.08-1.16.61 1.56.23 2.71.11 3 .72.79 1.16 1.8 1.16 3.03 0 4.32-2.64 5.27-5.15 5.55.4.35.75 1.03.75 2.08v3.1c0 .3.2.65.78.54A11.2 11.2 0 0 0 12 .8Z"/></svg>
+                </a></li>
+                <li><a href="https://open.spotify.com/artist/4HbVDByYblwkCJO3y2aE3m" aria-label="Spotify" title="Spotify">
+                    <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><circle cx="12" cy="12" r="11" fill="#1db954"/><path d="M5.5 9c4.6-1.4 9.7-.9 13.3 1.3M6.5 12.3c3.8-1.1 8-.7 11 1.1M7.3 15.4c3.1-.8 6.4-.5 8.9.9" fill="none" stroke="#111" stroke-width="1.7" stroke-linecap="round"/></svg>
+                </a></li>
             </ul>
         </div>
     </section>
 </main>
-    
+<footer class="site-footer">
+    <p>© 2026 Bharat Gagan</p>
+    <a href="mailto:bharatgagan07@gmail.com">Let’s connect <span aria-hidden="true">↗</span></a>
+</footer>
 </body>
 </html>
