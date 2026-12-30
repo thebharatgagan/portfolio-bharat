@@ -146,6 +146,12 @@ header{
     line-height: 30px;
 }
 
+.left_hero_container p{
+    display: flex;
+    justify-content: space-between;
+    line-height: 50px;
+}
+
 .right_hero_container{
     display: flex;
     justify-content: space-between;
